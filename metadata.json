@@ -1,0 +1,8 @@
+{
+  "name": "Remix Balanza - Finanzas y Costos para Repostería",
+  "description": "Balanza: Sistema de gestión financiera y contabilidad básica para empresas de repostería: costeo directo de recetas, prorrateo operativo, pricing inteligente y control de ventas.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
